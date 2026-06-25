@@ -4,3 +4,4 @@ Git has a mutable index called stage.
 aigzz  aigzz aigzz
 master modify
 git merge conflict feature1
+dev modify
